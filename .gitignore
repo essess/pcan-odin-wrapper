@@ -1,0 +1,10 @@
+# Build output from the test and example commands
+build/
+build_x86/
+*.exe
+*.pdb
+*.obj
+AGENTS.md
+
+# Local agent instructions. Intentionally not committed; for the developer only.
+AGENTS.md
